@@ -3,10 +3,11 @@
 Firmware engineer at Stukes Defense (bare-metal ARM Cortex-M, sensor driver
 bring-up, and secure onboard data acquisition).
 
-I studied CS at NJIT and spent most of it well above the hardware. Embedded systems  pulled me down the stack and most of my work now is
+I studied CS at NJIT and spent most of it well above the hardware. Embedded systems pulled me down the stack and most of my work now is
 drivers written against reference manuals, protocol traffic traced on a logic
-analyzer, and state machines that have to hold up unattended. Controls is where
-I'm headed next, working with the same logic, but moving real equipment.
+analyzer, and state machines that have to hold up unattended. Alongside firmware, I'm moving
+into data center and hardware technician work: servers, power, cooling, and
+methodical break-fix. For now that's a home lab, documented below.
 
 **[agrawmin.com](https://www.agrawmin.com)** · [LinkedIn](https://www.linkedin.com/in/agraw-min/)
 
@@ -24,6 +25,12 @@ defense sensor application. Board bring-up, register-level I2C drivers, an SPI
 microSD driver written from scratch, and authenticated encryption at rest.
 Sole firmware developer. *Source not public.*
 → [Case study](https://www.agrawmin.com/projects/data-acquisition-platform)
+
+**[Bare-Metal Proxmox Bring-Up](https://github.com/Agraw-Mindaye/bare-metal-proxmox)** — Home lab: tearing down,
+cleaning and rebuilding an AM5 desktop (Ryzen 9 7900X, ASUS B650E) into a Proxmox VE host.
+Documented like a change ticket: verified backups, a captured BIOS baseline and a
+Windows thermal baseline taken before any hardware is touched, with after-rebuild
+temperatures to compare against. *In progress: Phase 0 of 6 complete.*
 
 **[Smart Environment Dashboard](https://github.com/Agraw-Mindaye/Smart-Environment-Dashboard)** — ESP32 environmental monitor with
 SD logging and an I2C LCD. Non-blocking scheduling so background sampling never
