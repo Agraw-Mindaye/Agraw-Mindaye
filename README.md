@@ -1,48 +1,26 @@
 # Agraw Mindaye
 
-Firmware engineer at Stukes Defense (bare-metal ARM Cortex-M, sensor driver
-bring-up, and secure onboard data acquisition).
+Embedded firmware engineer at Stukes Defense (bare-metal ARM Cortex-M, register-level peripheral drivers, and secure onboard data acquisition) and contract access-control specialist at United Nations Headquarters.
 
-I studied CS at NJIT and spent most of it well above the hardware. Embedded systems pulled me down the stack and most of my work now is
-drivers written against reference manuals, protocol traffic traced on a logic
-analyzer, and state machines that have to hold up unattended. Alongside firmware, I'm moving
-into data center and hardware technician work: servers, power, cooling, and
-methodical break-fix. For now that's a home lab, documented below.
+I studied Computer Science at NJIT and work directly at the hardware-software boundary—writing C/C++ drivers against reference manuals, tracing bus traffic on logic analyzers and oscilloscopes, and building deterministic state machines validated across multi-hour stress tests. Alongside embedded systems, I am building bare-metal Linux, Proxmox virtualization, and x86 hardware triage skills through a full workstation teardown and home lab documented below.
 
-**[agrawmin.com](https://www.agrawmin.com)** · [LinkedIn](https://www.linkedin.com/in/agraw-min/)
+**[agrawmin.com](https://agrawmin.com)** · **[LinkedIn](https://linkedin.com)**
 
----
-
-`Embedded C/C++` · `Ladder Logic / Structured Text` · `ARM Cortex-M` · `STM32` ·
-`ESP32` · `I2C / SPI / UART` · `FatFs` · `Logic analyzer / oscilloscope`
-
----
+**Core Stack:** `C` · `C++` · `Python` · `Bash` · `ARM Cortex-M` · `STM32` · `ESP32` · `I2C / SPI / UART / USB CDC` · `FatFs` · `Linux` · `Proxmox VE` · `TCP/IP` · `Logic Analyzer / Oscilloscope`
 
 ### Projects
 
-**Secure Data Acquisition Platform** — Bare-metal Cortex-M33 platform for a
-defense sensor application. Board bring-up, register-level I2C drivers, an SPI
-microSD driver written from scratch, and authenticated encryption at rest.
-Sole firmware developer. *Source not public.*
-→ [Case study](https://www.agrawmin.com/projects/data-acquisition-platform)
+**Secure Data Acquisition Platform** — Firmware engineer at Stukes Defense. Bare-metal STM32U575 (ARM Cortex-M33) platform featuring clock/watchdog bring-up, register-level I2C sensor drivers (LSM6DSOX, TMP117), a raw SPI microSD block driver over FatFs, and Heatshrink-compressed, AES-256-GCM encrypted block logging. *Source private.*
 
-**[Bare-Metal Proxmox Bring-Up](https://github.com/Agraw-Mindaye/bare-metal-proxmox)** — Home lab: tearing down,
-cleaning and rebuilding an AM5 desktop (Ryzen 9 7900X, ASUS B650E) into a Proxmox VE host.
-Documented like a change ticket: verified backups, a captured BIOS baseline and a
-Windows thermal baseline taken before any hardware is touched, with after-rebuild
-temperatures to compare against. *In progress: Phase 0 of 6 complete.*
+**Bare-Metal Proxmox & Linux Home Lab** — Full hardware teardown and rebuild of an AM5 x86 workstation (Ryzen 9 7900X, ASUS B650E, 64 GB DDR5) into a bare-metal Proxmox VE Linux host. Covers BIOS/UEFI configuration, thermal baselining, storage cutover guardrails, local networking, Python/Bash health-check scripts (`smartctl`, `ethtool`, `dmesg`), and ops-style Markdown runbooks. → [`bare-metal-proxmox`](https://github.com)
 
-**[Smart Environment Dashboard](https://github.com/Agraw-Mindaye/Smart-Environment-Dashboard)** — ESP32 environmental monitor with
-SD logging and an I2C LCD. Non-blocking scheduling so background sampling never
-stalls while the user scrolls the log.
-→ [Case study](https://www.agrawmin.com/projects/smart-environment-dashboard)
+**Smart Environment Dashboard** — ESP32 environmental monitor with SD card logging, an I2C LCD, and button navigation using non-blocking polling logic so background sensor sampling never stalls during UI review. → [`Smart-Environment-Dashboard`](https://github.com)
 
-**[LED Control Panel](https://github.com/Agraw-Mindaye/LED-Control-Panel)** — Button-driven mode state machine with
-interrupt-based input handling and debounce.
-→ [Case study](https://www.agrawmin.com/projects/led-control-panel)
+**LED Control Panel** — Button-driven hardware state machine on Arduino featuring input debouncing and modular separation between hardware I/O and application logic.
 
 ### Experience
 
-**Software Development Intern** — NAGY Ventures, Newark NJ · Sep–Dec 2024
-Built a centralized client portal in React, integrating real-time social media
-APIs for engagement tracking and cutting manual reporting overhead.
+* **Embedded Firmware Engineer** — Stukes Defense (Early-Stage Startup), Lyndhurst, NJ · Dec 2025 – Present
+* **Security Access Specialist (Contract)** — United Nations Headquarters, Dept. of Safety and Security, New York, NY · May 2026 – Present
+* **AI Trainer (Contract)** — Handshake AI, Remote · Oct 2025 – Mar 2026
+* **Software Developer Intern** — NAGY Ventures, Newark, NJ · Sep 2024 – Dec 2024
