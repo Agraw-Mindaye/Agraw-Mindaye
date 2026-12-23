@@ -4,7 +4,7 @@ Embedded firmware engineer at Stukes Defense (bare-metal ARM Cortex-M and secure
 
 I studied Computer Science at NJIT and work directly at the hardware-software boundary, where I write drivers against reference manuals, trace bus traffic on logic analyzers and oscilloscopes, and build deterministic state machines validated across multi-hour stress tests. Alongside embedded systems, I am building bare-metal Linux, Proxmox virtualization, and x86 hardware triage skills through a full workstation teardown and home lab documented below.
 
-**[agrawmin.com](https://agrawmin.com)** · **[LinkedIn](https://linkedin.com)**
+**[agrawmin.com](https://agrawmin.com)** · **[LinkedIn](https://linkedin.com/in/agraw-min)**
 
 **Core Stack:** 
 \
@@ -15,9 +15,9 @@ I studied Computer Science at NJIT and work directly at the hardware-software bo
 **Secure Data Acquisition Platform** — Firmware engineer at Stukes Defense. Bare-metal STM32U575 (ARM Cortex-M33) platform featuring clock/watchdog bring-up, register-level I2C sensor drivers (LSM6DSOX, TMP117), a raw SPI microSD block driver over FatFs, and Heatshrink-compressed, AES-256-GCM encrypted block logging.
 *[Source private].*
 
-**Bare-Metal Proxmox & Linux Home Lab** — Full hardware teardown and rebuild of an AM5 x86 workstation (Ryzen 9 7900X, ASUS B650E, 64 GB DDR5) into a bare-metal Proxmox VE Linux host. Covers BIOS/UEFI configuration, thermal baselining, storage cutover guardrails, local networking, Python/Bash health-check scripts (`smartctl`, `ethtool`, `dmesg`), and ops-style Markdown runbooks. → [`bare-metal-proxmox`](https://github.com)
+**Bare-Metal Proxmox & Linux Home Lab** — Full hardware teardown and rebuild of an AM5 x86 workstation (Ryzen 9 7900X, ASUS B650E, 64 GB DDR5) into a bare-metal Proxmox VE Linux host. Covers BIOS/UEFI configuration, thermal baselining, storage cutover guardrails, local networking, Python/Bash health-check scripts (`smartctl`, `ethtool`, `dmesg`), and ops-style Markdown runbooks. → [`bare-metal-proxmox`](https://github.com/Agraw-Mindaye/bare-metal-proxmox)
 
-**Smart Environment Dashboard** — ESP32 environmental monitor with SD card logging, an I2C LCD, and button navigation using non-blocking polling logic so background sensor sampling never stalls during UI review. → [`Smart-Environment-Dashboard`](https://github.com)
+**Smart Environment Dashboard** — ESP32 environmental monitor with SD card logging, an I2C LCD, and button navigation using non-blocking polling logic so background sensor sampling never stalls during UI review. → [`Smart-Environment-Dashboard`](https://github.com/Agraw-Mindaye/Smart-Environment-Dashboard)
 
 **LED Control Panel** — Button-driven hardware state machine on Arduino featuring input debouncing and modular separation between hardware I/O and application logic.
 
